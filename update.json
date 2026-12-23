@@ -1,23 +1,23 @@
 {
-  "version": "5.12.17",
+  "version": "5.25.0",
   "notes": "",
-  "pub_date": "2026-11-16T19:43:49Z",
+  "pub_date": "2026-12-23T00:41:20Z",
   "platforms": {
     "linux-x86_64": {
-      "url": "https://github.com/pbracc/Open73_app/releases/download/v5.12.17/open73_5.12.17_amd64.AppImage.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSamI3WDNmdUVNMVgvaXNjb1dnQitxaGRLTFZZZmVIaHl4UVh1WXNTWTVsNFZDN0Irc1E0LzNOU0d6ZXJtcWZkbjlGUWpJVjJkL1NWcFdKVHpWU2g2TmFNMC9IRnNHendBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0ODQ5MzIxCWZpbGU6b3BlbjczXzUuMTIuMTdfYW1kNjQuQXBwSW1hZ2UudGFyLmd6ClNPR0xRS052L1pYdytyMmdPK1I0STdueDh2RXlraStmS0MrL0xCcVNkc0tSNVNjRmpxV3c4dnViNU9nbDd0aHI4cGpKTmthZi9oY3FqcU9rTEJqQkJnPT0K"
+      "url": "https://github.com/pbracc/Open73_app/releases/download/v5.25.0/open73_5.25.0_amd64.AppImage.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSamI3WDNmdUVNMVJBQUJkMWMwQkZ4Um1DSDdEODRSRVQvZm9ncFB1QXVQV0REamZIZVNTUW9sWS96ajRmcUJnQ3RsZUtnTUZTckJ4cTRGYlFlNjgxRUo0UElRbHYxeGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY5MjExCWZpbGU6b3BlbjczXzUuMjUuMF9hbWQ2NC5BcHBJbWFnZS50YXIuZ3oKdWlMSGZoZWh3UWRMaDF4WWJ0N3RIZzczUGszT1ozeVU2RXQ4MzdRZVF2bkljVU12TzVuaHJKRllCcmdwZVJFa0YyK2VhUTR5OUx2YXdmSUIzbU1QRGc9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/pbracc/Open73_app/releases/download/v5.12.17/open73_5.12.17_x64_en-US.msi.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSamI3WDNmdUVNMVRjRVJQRDFsbVJiSEMyL29ld1k2Ry91RG5Gejd2b3hjUTBGZFo2dVpuN25CdjdjUVdBSnNoWTJuK1FrL05pK3NBdXpOaEVxdWc5NXRBM2REWmZ3bWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0ODU2MDQ0CWZpbGU6b3BlbjczXzUuMTIuMTdfeDY0X2VuLVVTLm1zaS56aXAKK1crc2NiLzA1YUMzWlhBNDdmbDVGUmZJVkRueXpvbHM3MjFrRG10K0ZNK3pSTE5tQVh2MDBEMEp3enJBU0QrMW9YenpOakl0dHBKN2RQWUJuM2Q4QlE9PQo="
+      "url": "https://github.com/pbracc/Open73_app/releases/download/v5.25.0/open73_5.25.0_x64_en-US.msi.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSamI3WDNmdUVNMWZha3hXSkc0MTBFM2YyMHRmdkZyNWM0NU5MTWJDR0lremt4Uzh0a01RNEk1QndNNTlCQnhOdU1mSWtocTMzMzJaemljS3g1Q1UvU0lQSGlPdnpqUEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg2MzMxCWZpbGU6b3BlbjczXzUuMjUuMF94NjRfZW4tVVMubXNpLnppcAp2SVNPSHlzWXFhUVZHRnBHVjZudTl1RTBDcGtzOFVDUWVZTkUyckdzR25FTVVQNk5wL1VreXhMY1RBcmhSdVpLd2Z2NW5HcVE2RVZpelNua2FCQkxEZz09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/pbracc/Open73_app/releases/download/v5.12.17/open73_5.12.17_intel.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSamI3WDNmdUVNMWNPWS9GMFdNUnFNUUkxNENKbGpRVFlMaXBiK2JzQTZxelo3ZTVzY3BkdHh1MXZta1c2SEFVRTVnVGRKcmdYZDQrdjZNUm40aUFabmZWUDI1MDlrOEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0ODU3NTU1CWZpbGU6b3BlbjczLmFwcC50YXIuZ3oKajNTMlZuc0JicnVTdXpOTDBqZjFQb29UNWQ0T2drTmpzVkdIOVZ5UTdQT2IwMFhqdk1LR0wrUHBwS3lOQ1greEhpeXNQRnpPS0lIek5MVDVsWjU2QXc9PQo="
+      "url": "https://github.com/pbracc/Open73_app/releases/download/v5.25.0/open73_5.25.0_intel.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSamI3WDNmdUVNMVNWY1JZektyYmZoUWw0eHJRc0VWV3V0dzU2ZHpBOGpZa2J2ZWdrN3ZheGIyQXh3Z05zM1hjUzJ4R1FRb1RiMmoxU0JHdno1RDYwUEhNdzJDVkNQTndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY4NjQ4CWZpbGU6b3BlbjczLmFwcC50YXIuZ3oKVFh0ekJ2dE5PNEwvbnJQdEdEWEl0MHRPTDdXNHpPbVhQVllVV2kzekdwRVlDVnVYa2g2S3R0eDlmYVg4bDRLNFdSUVBuUDRkY0xBbnNyYnNzejNCQlE9PQo="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/pbracc/Open73_app/releases/download/v5.12.17/open73_5.12.17_arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSamI3WDNmdUVNMWFKNklrYTIvNlh4Qkp5QkRLRkFxbDg1WkhtUmFERzExMEwzSXJKQmwxdjd0a29UUlpHR0dheUI5U2JEYlVWUlZKbkpseW5xdlJqRUtWZlh4NjdCZ0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0ODU3OTU4CWZpbGU6b3BlbjczLmFwcC50YXIuZ3oKdnJxdGxwTDJTQzV6dDJsMlpRWWlmOGhaMTZNdHZwakRSNG5CZ2lGV2ttcXh1ZkN2bk1sdUhtV0RxMEVuT0VnbzM2OVNZRXFLMWJncXJFZ3FYSTJLQ3c9PQo="
+      "url": "https://github.com/pbracc/Open73_app/releases/download/v5.25.0/open73_5.25.0_arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSamI3WDNmdUVNMVhuQ2JMQjdYUkhtLzBVRVRBcTFWbWFMNDAwUjQyUXBwaEFrbnhVcE10OHUxeGZTd0hRNnBibWM2WkNsM2NFYWZKaEUzQm9IbGFRak9WbEdLZGVQTlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY5NTc0CWZpbGU6b3BlbjczLmFwcC50YXIuZ3oKRXlGWlFmN2VXTVRvL3VLbjdnNmlXRzVyVU9EbEhzMkxLbkpMV0piNHVQaytjV1FZUzFRZDI1UXdFcUE5YWlSY0FuMkhYNXJCeWxLcWdTODk5SWtoQ3c9PQo="
     }
   }
 }
